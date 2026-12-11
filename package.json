@@ -17,7 +17,7 @@
     "command-line-args": "^6.0.1",
     "discord.js": "^14.18.0",
     "dotenv": "^16.0.2",
-    "mongoose": "^8.11.0",
+    "mongoose": "^9.13.4",
     "moonlink.js": "^4.4.14",
     "node-fetch": "^3.3.2",
     "pino": "^9.6.0",
